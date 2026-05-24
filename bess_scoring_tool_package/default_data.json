@@ -1,0 +1,266 @@
+{
+  "project": {
+    "targetMWhPOI": 225,
+    "batteryLimitMWhBOL": 225,
+    "pcsMW": 56.25,
+    "durationHours": 4,
+    "poi": "33 kV MV switchgear / RES plant MV system",
+    "application": "Off-grid green ammonia renewable smoothing and process reliability",
+    "ambientC": 50,
+    "soh20": 0.7604,
+    "rte20": 0.822098,
+    "dodDefault": 1.0,
+    "dodConservative": 0.9
+  },
+  "gates": [
+    "Meets 225 MWh BOL battery basis",
+    "Meets 56.25 MW PCS at project ambient",
+    "Supports 4-hour duration",
+    "POI is 33 kV MV switchgear",
+    "Suitable for off-grid operation",
+    "Works at 50\u00b0C site ambient",
+    "Provides 20-year SOH table",
+    "Provides RTE at MV POI",
+    "Full fire-safety package",
+    "50 Hz project compatibility confirmed",
+    "Battery / PCS / MV transformer limits defined",
+    "Warranty aligned with project duty"
+  ],
+  "categories": [
+    {
+      "id": "bod",
+      "category": "BOD compliance",
+      "weight": 6,
+      "check": "225 MWh BOL, 56.25 MW PCS, 4h duration, 33 kV POI, 50 Hz compatibility",
+      "acceptance": "Must match project BOD exactly."
+    },
+    {
+      "id": "soh",
+      "category": "SOH degradation / cycle life",
+      "weight": 10,
+      "check": "Annual SOH table, cycle life, calendar degradation, capacity retention, throughput",
+      "acceptance": "Must prove Year-20 usable MWh at POI."
+    },
+    {
+      "id": "eol",
+      "category": "EOL capacity / oversizing strategy",
+      "weight": 8,
+      "check": "Day-one oversizing, augmentation strategy, final Year-20 delivered MWh",
+      "acceptance": "Must deliver target after SOH, DoD and RTE losses."
+    },
+    {
+      "id": "warranty",
+      "category": "Warranty strength",
+      "weight": 8,
+      "check": "Years, throughput limit, exclusions, performance guarantee, remedies",
+      "acceptance": "Must cover actual duty profile, high ambient and off-grid operation."
+    },
+    {
+      "id": "rte",
+      "category": "Efficiency / RTE at MV POI",
+      "weight": 8,
+      "check": "RTE at rated/part load, PCS losses, transformer losses, aux losses, cable losses",
+      "acceptance": "Use RTE at 33 kV MV POI, not cell-only or inverter-only RTE."
+    },
+    {
+      "id": "battery",
+      "category": "Battery container technical quality",
+      "weight": 6,
+      "check": "Cell chemistry, Ah, MWh/container, DC voltage, BMS, aux consumption",
+      "acceptance": "Must be compatible with 1500 VDC class PCS and project C-rate."
+    },
+    {
+      "id": "cooling",
+      "category": "Cooling / thermal management",
+      "weight": 6,
+      "check": "Liquid vs air cooling, derating, cell \u0394T, HVAC redundancy, 50\u00b0C ambient",
+      "acceptance": "Liquid cooling preferred for high-ambient desert conditions."
+    },
+    {
+      "id": "safety",
+      "category": "Safety design",
+      "weight": 7,
+      "check": "Fire detection, suppression, gas detection, propagation mitigation, LFP chemistry",
+      "acceptance": "UL 9540A / IEC / NFPA evidence preferred."
+    },
+    {
+      "id": "pcs",
+      "category": "PCS compatibility and performance",
+      "weight": 7,
+      "check": "DC voltage window, current limits, derating, overload, reactive power, harmonics",
+      "acceptance": "Must meet 56.25 MW at project ambient."
+    },
+    {
+      "id": "mvtx",
+      "category": "MV transformer and MV skid design",
+      "weight": 6,
+      "check": "Transformer rating, cooling, impedance, losses, oil containment, skid integration",
+      "acceptance": "Must define whether transformer is included or EPC-supplied."
+    },
+    {
+      "id": "mvsw",
+      "category": "MV switchgear / RMU / collector design",
+      "weight": 5,
+      "check": "33 kV collector, ring/radial topology, RMU, relay protection, arc rating",
+      "acceptance": "Must terminate at 33 kV MV POI switchgear."
+    },
+    {
+      "id": "offgrid",
+      "category": "Off-grid dynamic performance",
+      "weight": 5,
+      "check": "Grid-forming, weak-grid, frequency support, voltage support, black-start option",
+      "acceptance": "Critical for green-ammonia off-grid plant."
+    },
+    {
+      "id": "ems",
+      "category": "Controls / EMS / SCADA",
+      "weight": 5,
+      "check": "EMS, BMS, PPC, IEC 61850, Modbus TCP, SOC control, renewable smoothing",
+      "acceptance": "Must integrate with wind, PV, electrolyzer and ammonia plant systems."
+    },
+    {
+      "id": "availability",
+      "category": "Availability / redundancy",
+      "weight": 4,
+      "check": "N, N+1, N-1, PCS failure, transformer failure, MV feeder isolation",
+      "acceptance": "Architecture should isolate failures without total plant loss."
+    },
+    {
+      "id": "environment",
+      "category": "Environmental robustness",
+      "weight": 4,
+      "check": "Sand, dust, humidity, corrosion, pollution, IP/NEMA, filters",
+      "acceptance": "Must suit desert/coastal high-pollution site."
+    },
+    {
+      "id": "om",
+      "category": "Maintainability / O&M",
+      "weight": 3,
+      "check": "Spares, access clearance, replacement time, local service, remote diagnostics",
+      "acceptance": "Must support 20-year operation."
+    },
+    {
+      "id": "footprint",
+      "category": "Footprint / logistics / civil works",
+      "weight": 3,
+      "check": "Container count, skid count, foundation, crane access, fire spacing, trenching",
+      "acceptance": "High-density systems score higher if safety is acceptable."
+    },
+    {
+      "id": "bankability",
+      "category": "Bankability / references / OEM strength",
+      "weight": 3,
+      "check": "Utility references, financial strength, production capacity, lender acceptance",
+      "acceptance": "Required for EPC and financing confidence."
+    },
+    {
+      "id": "commercial",
+      "category": "Commercial optimization / LCOE impact",
+      "weight": 4,
+      "check": "CAPEX, OPEX, losses, augmentation CAPEX, degradation reserve, spares",
+      "acceptance": "Optimize lifetime cost per delivered MWh at MV POI."
+    }
+  ],
+  "oems": [
+    {
+      "name": "CATL Base + SMA MVPS",
+      "type": "Split DC battery + centralized PCS/MVPS",
+      "containerMWh": 5.015,
+      "bodUnits": 45,
+      "oversize100": 72,
+      "oversize90": 80,
+      "pcs": "8 \u00d7 SMA MVPS 9200",
+      "mv": "16 \u00d7 MV transformers; 33 kV collector required"
+    },
+    {
+      "name": "CATL TENER + SMA MVPS",
+      "type": "High-density split DC battery + centralized PCS/MVPS",
+      "containerMWh": 6.25,
+      "bodUnits": 36,
+      "oversize100": 58,
+      "oversize90": 64,
+      "pcs": "8 \u00d7 SMA MVPS 9200",
+      "mv": "16 \u00d7 MV transformers; 33 kV collector required"
+    },
+    {
+      "name": "Trina Elementa 2 + PE/SMA",
+      "type": "Split DC battery + distributed or centralized PCS",
+      "containerMWh": 5.015,
+      "bodUnits": 45,
+      "oversize100": 72,
+      "oversize90": 80,
+      "pcs": "SMA MVPS or distributed PE PCSK",
+      "mv": "MV transformer skids + RMU/ring collector required"
+    },
+    {
+      "name": "HiTHIUM 6.25 MWh + PE",
+      "type": "High-density split DC battery + distributed PCS",
+      "containerMWh": 6.25,
+      "bodUnits": 36,
+      "oversize100": 58,
+      "oversize90": 64,
+      "pcs": "Distributed PE PCSK branches",
+      "mv": "Local MV transformer skids + ring bus recommended"
+    },
+    {
+      "name": "BYD MC Cube-T + PE/SMA",
+      "type": "High-density battery container + external PCS",
+      "containerMWh": 6.432,
+      "bodUnits": 35,
+      "oversize100": 56,
+      "oversize90": 63,
+      "pcs": "PE or SMA architecture",
+      "mv": "MV transformer skid and collector required"
+    },
+    {
+      "name": "SolBank 3.0 + PE/SMA",
+      "type": "5 MWh-class battery container + external PCS",
+      "containerMWh": 5.016,
+      "bodUnits": 45,
+      "oversize100": 72,
+      "oversize90": 80,
+      "pcs": "PE or SMA architecture",
+      "mv": "MV transformer skid and collector required"
+    },
+    {
+      "name": "Sungrow PowerTitan 2.0",
+      "type": "Integrated AC block system",
+      "containerMWh": 5.015,
+      "bodUnits": 45,
+      "oversize100": 72,
+      "oversize90": 80,
+      "pcs": "Integrated LV PCS per block",
+      "mv": "External 690 V / 33 kV transformer stations + MV collector"
+    },
+    {
+      "name": "Sungrow PowerTitan 3.0",
+      "type": "High-density integrated AC block system",
+      "containerMWh": 6.9,
+      "bodUnits": 33,
+      "oversize100": 53,
+      "oversize90": 58,
+      "pcs": "Integrated PCS per block",
+      "mv": "Vendor/EPC MV transformer blocks + MV collector"
+    },
+    {
+      "name": "Tesla Megapack 4h",
+      "type": "Fully integrated AC BESS unit",
+      "containerMWh": 3.916,
+      "bodUnits": 58,
+      "oversize100": 92,
+      "oversize90": 103,
+      "pcs": "Integrated inverter",
+      "mv": "External LV/MV transformer stations + MV collector"
+    },
+    {
+      "name": "Huawei Smart String ESS",
+      "type": "Smart-string semi-integrated ESS",
+      "containerMWh": 4.472,
+      "bodUnits": 51,
+      "oversize100": 81,
+      "oversize90": 90,
+      "pcs": "Integrated smart-string PCS / paired system",
+      "mv": "External transformer station and 33 kV collector required"
+    }
+  ]
+}
